@@ -1,0 +1,64 @@
+ManifestFileVersion: 0
+CRC: 2351168642
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7775838a00e9ddf79b7d3375f0574113
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: ab91e9b37686e69fd2c3a5463344a4af
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7775838a00e9ddf79b7d3375f0574113
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 102
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8c5a15a4010ea41d2b108e0f73665405, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3d166255cacf07b4292b8402b3ddefc5, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: EventDelegate
+- AssemblyName: Assembly-CSharp
+  ClassName: TaxiDataTypes/TaxiBody
+- AssemblyName: Assembly-CSharp
+  ClassName: TaxiDataTypes/TwinColor
+- AssemblyName: Assembly-CSharp
+  ClassName: TaxiDataTypes/UpgradeData
+Assets:
+- Assets/_Resourcess/AssetBundleCars/Taxi_04.prefab
+- Assets/_Resourcess/AssetBundleCars/Taxi_03.prefab
+- Assets/_Resourcess/AssetBundleCars/Taxi_02.prefab
+Dependencies: []

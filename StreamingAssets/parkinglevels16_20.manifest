@@ -1,0 +1,118 @@
+ManifestFileVersion: 0
+CRC: 1609911305
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 116609ebeae08dde7d23969beba80f19
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 6bbbfde191d7c806bf4381a44de6d0ac
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 116609ebeae08dde7d23969beba80f19
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 54
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 102
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 965504d4e6a5a47e99f80f07deb3b1b7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d8fc3f77de35140389619dcfdfba2476, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5a1ee2430f5e1c640a410e3a92858786, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c72887219efa8994d938b47f07b6625e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ccb8e363135d6d741ab7fabdfc1431fd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8c31d6edef7895746b718cd815474ba1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b8f2810a20460894690b9c5d4b433d23, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6fcf67e7bf3484bffa9f9f1b3e877858, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a1634ffd08c27472d91a6dae7caa2eb0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 196a38f32d421d44eb21abcc703e8589, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 63c67f00e6582cd47b8c29149443d6b2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0162140e9501847e1b97dc85441c109a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 826de8b22bf85c748a5014b149c571ae, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 96451058ec4ed5346bb03b1603f4b98c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 66b98cf643678c845b2a8ee2683501bb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9f90ad7f56acda54c9b5e5cf33dfa0a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c25271813931d814680ab7c84ef90710, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 121
+  Script: {instanceID: 0}
+- Class: 123
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 146
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 238
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: TaxiDataTypes/TaxiBody
+Assets:
+- Assets/_Resourcess/PARKING_LEVELS/Level18.prefab
+- Assets/_Resourcess/PARKING_LEVELS/Level17.prefab
+- Assets/_Resourcess/PARKING_LEVELS/Level20.prefab
+- Assets/_Resourcess/PARKING_LEVELS/Level19.prefab
+- Assets/_Resourcess/PARKING_LEVELS/Level16.prefab
+Dependencies: []

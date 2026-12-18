@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 1872696398
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: parkinglevels3_5
+      Dependencies: {}
+    Info_1:
+      Name: parkinglevels6_8
+      Dependencies: {}
+    Info_2:
+      Name: parkinglevels9_11
+      Dependencies: {}
+    Info_3:
+      Name: parkinglevels12_15
+      Dependencies: {}
+    Info_4:
+      Name: parkinglevels16_20
+      Dependencies: {}
+    Info_5:
+      Name: selection_cars
+      Dependencies: {}
+    Info_6:
+      Name: player_car
+      Dependencies: {}
+    Info_7:
+      Name: parking-menu
+      Dependencies: {}
